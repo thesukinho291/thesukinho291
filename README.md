@@ -13,7 +13,6 @@ Toco a [PachBann](https://pachbann.com.br), onde faço sites e sistemas para peq
 | [PachBann](https://github.com/thesukinho291/PachBann) | Site da minha empresa, com painel de conteúdo e captura de contatos | Vite, Postgres (Neon), Resend |
 | [LeadRanker](https://github.com/thesukinho291/LeadRanker) | App desktop que busca empresas no mapa e diz quais vale a pena prospectar primeiro | Python, CustomTkinter, OpenStreetMap |
 | [MouthClick](https://github.com/thesukinho291/MouthClick) | Controle do mouse pela webcam: o nariz move o cursor e a língua clica | Python, MediaPipe, OpenCV |
-| [Vice Radar](https://github.com/thesukinho291/vice-radar) | Ranking de lives de GTA VI na Twitch, YouTube e Kick | Node.js, Supabase |
 | [Portfólio](https://github.com/thesukinho291/portfolio) | Meu site pessoal, com o tema da corrida da Steel Ball Run | HTML, CSS, JavaScript |
 
 ### No dia a dia
